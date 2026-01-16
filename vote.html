@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vote</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="checkLogin(); loadResults();">
+
+<header>
+  <h1>UTG Online Voting System</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="vote.html">Vote</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="#" onclick="logout()">Logout</a>
+  </nav>
+</header>
+
+<main class="vote-main">
+
+
+  <div class="vote-card slide-in">
+    <h2>Cast Your Vote</h2>
+
+    <input type="text" id="studentId" placeholder="Student ID">
+
+    <div class="candidates">
+      <label class="candidate">
+        <input type="radio" name="candidate" value="A">
+        <span>Assan Jeng</span>
+      </label>
+
+      <label class="candidate">
+        <input type="radio" name="candidate" value="B">
+        <span>Aisha Jaiteh</span>
+      </label>
+
+      <label class="candidate">
+        <input type="radio" name="candidate" value="C">
+        <span>Modou Lamin Jobe</span>
+      </label>
+    </div>
+
+    <button onclick="openPopup('approveVote')">Proceed to Approve</button>
+    <p id="message"></p>
+  </div>
+
+
+  <div class="results-card fade-in">
+    <h2>Live Results</h2>
+    <p>Assan Jeng: <span id="a">0</span></p>
+    <p>Aisha Jaiteh: <span id="b">0</span></p>
+    <p>Modou Lamin Jobe: <span id="c">0</span></p>
+  </div>
+
+</main>
+
+<!-- APPROVAL POPUP -->
+<div class="popup" id="approveVote">
+  <div class="popup-content scale-in">
+    <h3>Confirm Vote</h3>
+    <p>Are you sure you want to submit your vote?</p>
+    <button onclick="submitVote(); closePopup('approveVote')">Yes, Submit</button>
+    <button class="cancel" onclick="closePopup('approveVote')">Cancel</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

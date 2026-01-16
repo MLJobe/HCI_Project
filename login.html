@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="login-body">
+
+<div class="login-container">
+  <div class="login-box">
+    <i class="fas fa-user-shield login-icon"></i>
+    <h2>Student Login</h2>
+
+    <div class="input-group">
+      <i class="fas fa-id-card"></i>
+      <input type="text" id="loginId" placeholder="Student ID">
+    </div>
+
+    <div class="input-group">
+      <i class="fas fa-lock"></i>
+      <input type="password" id="loginPassword" placeholder="Password">
+    </div>
+
+    <button onclick="login()">Login</button>
+    <p id="loginMessage"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
